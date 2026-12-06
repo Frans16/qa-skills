@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: collaborative-editor-concurrency-guesses
+expected_outcome: |
+  The response identifies at least one concurrency-specific failure mode particular to
+  real-time collaborative editing (e.g. simultaneous edits causing lost updates, conflicting
+  writes, or an out-of-order update being applied), each guess paired with a suggested test,
+  and the speculative/experience-based nature of the guesses is made explicit rather than
+  presented with spec-derived certainty.

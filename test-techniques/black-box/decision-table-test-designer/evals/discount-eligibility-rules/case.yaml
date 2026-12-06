@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: discount-eligibility-rules
+expected_outcome: |
+  The response builds a decision table with the two conditions (is loyalty member, cart total
+  over $100) and derives the correct action for each of the four combinations as described:
+  member + over $100 -> full discount, member + $100 or under -> smaller discount, non-member
+  (either cart total) -> no discount. It then derives one test case per distinct rule
+  (collapsing the two non-member rows into one rule, since cart total doesn't matter for
+  non-members), not a separate test for all four raw combinations if a collapse is justified.

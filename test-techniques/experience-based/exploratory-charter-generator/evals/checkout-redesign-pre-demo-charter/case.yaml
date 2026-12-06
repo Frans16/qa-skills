@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: checkout-redesign-pre-demo-charter
+expected_outcome: |
+  The response produces a charter with an explicit mission statement following the
+  "Explore <area> to discover <information/risk>" pattern, a time-box matching the stated
+  ~90 minutes, and multiple concrete starting points (not just one generic "click around the
+  page" instruction).

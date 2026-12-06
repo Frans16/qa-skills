@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: maps-missing-analysis-and-closure
+expected_outcome: |
+  The response maps the described workflow onto the seven ISTQB fundamental test process
+  activities (planning, monitoring & control, analysis, design, implementation, execution,
+  completion), presented as a table or similarly structured comparison. It flags test
+  analysis as collapsed into test design (deriving conditions straight from the ticket with
+  no separate step) and test completion/closure as missing, matching what the prompt
+  described, and each flagged gap includes a concrete risk if left unaddressed rather than a
+  bare citation of the ISTQB process.

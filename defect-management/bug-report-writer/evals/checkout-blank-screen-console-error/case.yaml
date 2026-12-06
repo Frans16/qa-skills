@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: checkout-blank-screen-console-error
+expected_outcome: |
+  The response quotes the exact console error line verbatim in an Evidence section, assigns
+  a severity level with reasoning tied to the checkout flow being blocked, and explicitly
+  states the environment details (Chrome, staging, v2.4.1) in an Environment field.

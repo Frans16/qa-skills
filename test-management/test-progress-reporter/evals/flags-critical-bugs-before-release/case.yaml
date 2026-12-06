@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: flags-critical-bugs-before-release
+expected_outcome: |
+  The response gives a verdict that is clearly NOT "ready to ship" given 3 unresolved Critical
+  bugs with no workaround and a release tomorrow. It correctly computes the pass rate as
+  roughly 79% (95/120) rather than just restating raw counts, and explicitly flags the 10
+  blocked test cases as an unresolved risk/gap rather than omitting them from the risk
+  picture.

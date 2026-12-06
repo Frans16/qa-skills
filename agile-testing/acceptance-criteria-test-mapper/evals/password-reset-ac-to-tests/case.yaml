@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: password-reset-ac-to-tests
+expected_outcome: |
+  The response produces at least one test case per acceptance criterion traceable to its AC
+  id, covers both negative paths (expired link, reused link), and flags unspecified details
+  (exact error copy, link format) rather than inventing them as given facts.

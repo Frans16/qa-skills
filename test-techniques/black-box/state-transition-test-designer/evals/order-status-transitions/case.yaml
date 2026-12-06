@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: order-status-transitions
+expected_outcome: |
+  The response models the five states and four valid transitions, and explicitly derives at
+  least one invalid-transition test case for attempting to cancel an order that is already
+  Shipped or Delivered (since the prompt states this must not be allowed), alongside tests for
+  the valid transitions. Output includes a state/transition table and a test case table.

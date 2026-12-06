@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: user-schema-boundary-and-invalid-records
+expected_outcome: |
+  Generated data includes explicit boundary records for age (18 and 120), at least one
+  invalid record violating a stated constraint (missing email or age outside 18-120), and all
+  records use clearly fictional values and correct types/enum values (plan is one of
+  free/pro/enterprise).

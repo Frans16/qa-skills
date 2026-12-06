@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: boundaries-for-quantity-field
+expected_outcome: |
+  The response derives boundary values around both the lower bound (1) and upper bound (50):
+  0, 1, 2, 49, 50, 51 (or an equivalent 2-value variant covering at minimum 1, 0, 50, 51), each
+  paired with the expected result (accepted or rejected), in a table. It covers both ends of
+  the range, not only the upper bound.

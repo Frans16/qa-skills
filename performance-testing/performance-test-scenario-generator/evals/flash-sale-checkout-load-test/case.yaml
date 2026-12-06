@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flash-sale-checkout-load-test
+expected_outcome: |
+  The response includes a scenario beyond the stated 500-user peak (stress/spike test),
+  defines concrete numeric pass/fail thresholds, and includes a ramp-up pattern rather than
+  only an instantaneous flat-load scenario.

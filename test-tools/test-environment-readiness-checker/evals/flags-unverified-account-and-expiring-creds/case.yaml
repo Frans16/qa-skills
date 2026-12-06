@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: flags-unverified-account-and-expiring-creds
+expected_outcome: |
+  The admin test account is marked as unverified/unknown rather than assumed Ready. The
+  sandbox credential expiry (Friday) is flagged as a risk even though it isn't an immediate
+  blocker for tomorrow's start. The response gives an explicit overall verdict (e.g. Go / No-go
+  / Go with noted risk), not just an unscored checklist.

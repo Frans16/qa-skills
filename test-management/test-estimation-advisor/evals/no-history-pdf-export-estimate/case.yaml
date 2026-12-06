@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: no-history-pdf-export-estimate
+expected_outcome: |
+  The response explicitly notes lower confidence / reliance on expert-based estimation due to
+  the lack of historical data, breaks the estimate into separate activities (e.g. test design,
+  execution, defect retest) rather than one single top-line number, and states at least one
+  key assumption that could change the estimate.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mixed-complexity-single-qa-sprint
+expected_outcome: |
+  The plan allocates clearly more QA depth to the saved searches feature than the cosmetic UI
+  tweak, explicitly accounts for the recurring regression commitment, and flags a capacity
+  risk given only 1 QA across all of this work in 2 weeks.

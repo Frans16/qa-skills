@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: prioritizes-payment-refund-over-cosmetic
+expected_outcome: |
+  The response ranks the payment refund flow as highest risk/priority and the footer link
+  cosmetic change as lowest priority with a correspondingly lighter test strategy (e.g. smoke
+  only). Likelihood and impact are reasoned about as separate dimensions rather than collapsed
+  into one unexplained score.

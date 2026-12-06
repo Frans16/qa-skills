@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: checkout-flow-device-os-matrix
+expected_outcome: |
+  The matrix covers more than just the latest OS version on each platform, includes variation
+  in network conditions beyond stable wifi, and flags the combinatorial explosion of full
+  coverage while recommending a prioritized/risk-based subset.

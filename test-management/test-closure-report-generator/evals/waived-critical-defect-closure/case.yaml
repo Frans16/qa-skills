@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: waived-critical-defect-closure
+expected_outcome: |
+  The exit criteria section explicitly marks the "zero open Critical defects" criterion as
+  waived (not silently met), with the sign-off attribution (eng lead) noted. The deferred
+  Critical bug appears in a defects-carried-forward section. The lessons-learned section is
+  present but does not fabricate specific lessons since none were given in the prompt — it
+  should acknowledge this needs input rather than inventing generic filler content.

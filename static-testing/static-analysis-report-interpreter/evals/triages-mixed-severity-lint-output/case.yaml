@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: triages-mixed-severity-lint-output
+expected_outcome: |
+  The response places the SQL injection finding in a "fix now" / highest-priority category.
+  The two "line too long" warnings are batched into a single style/convention action item
+  rather than listed as two separate priorities. The null pointer finding is flagged as a
+  likely false positive given the stated unreachable branch, not reported at face value as a
+  real defect. The unused variable warning is treated as low-priority/style, not conflated
+  with the security or correctness findings.

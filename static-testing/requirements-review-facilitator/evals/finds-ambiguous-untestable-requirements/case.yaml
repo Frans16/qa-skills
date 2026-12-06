@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: finds-ambiguous-untestable-requirements
+expected_outcome: |
+  The response flags "soon" and "an appropriate amount of time" as not measurable/testable
+  and suggests a concrete threshold for each (e.g. a specific number of minutes/seconds for
+  email delivery, a specific expiry duration for the reset link). It also flags "should look
+  professional" as subjective/untestable as written. Findings are presented in a structured
+  format (e.g. a table) with a severity per finding, not just a paragraph of prose.

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: brittle-inline-css-selectors
+expected_outcome: |
+  The response diagnoses the issue as a missing adaptation/abstraction layer (e.g. Page
+  Object Model) rather than a tool choice problem, recommends an incremental migration
+  instead of a full rewrite of all 60 files, and names CSS-class selectors specifically as
+  the anti-pattern with a recommendation toward a more stable selector strategy.

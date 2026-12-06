@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: flags-pesticide-paradox-regression-suite
+expected_outcome: |
+  The response identifies the pesticide paradox as the specific principle at stake (a long-
+  unchanged suite with a flat, very high pass rate has likely stopped finding new defect
+  classes). It should not conclude the product is bug-free just because the suite passes
+  (avoiding the absence-of-errors fallacy), and should give a concrete recommended action
+  (revise or add new test cases, target recent changes/defect clusters) rather than only a
+  diagnosis.

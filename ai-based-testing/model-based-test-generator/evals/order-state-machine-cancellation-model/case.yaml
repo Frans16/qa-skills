@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: order-state-machine-cancellation-model
+expected_outcome: |
+  The response covers every valid transition, includes explicit negative tests that Cancelled
+  cannot be reached from Shipped or Delivered, and presents the model/transition coverage in a
+  structured, traceable form such as a table or diagram.

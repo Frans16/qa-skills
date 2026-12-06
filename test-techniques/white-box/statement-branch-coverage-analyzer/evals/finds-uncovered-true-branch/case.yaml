@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: finds-uncovered-true-branch
+expected_outcome: |
+  The response identifies that a test with order.weight > 50 is needed to cover the untested
+  true branch, suggests a concrete input value (e.g. weight = 60) with the correctly
+  calculated expected result (150), and explicitly discusses branch coverage (not just
+  statement/line coverage) as the relevant metric here.

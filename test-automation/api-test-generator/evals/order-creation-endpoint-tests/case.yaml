@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: order-creation-endpoint-tests
+expected_outcome: |
+  Generated tests include a happy-path test asserting 201, a negative test for an empty items
+  array asserting 400, and an auth test for a missing/invalid token asserting 401 that uses an
+  environment variable placeholder for the token rather than a hardcoded literal value.

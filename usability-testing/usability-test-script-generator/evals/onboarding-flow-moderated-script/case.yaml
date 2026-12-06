@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: onboarding-flow-moderated-script
+expected_outcome: |
+  The script provides neutral, goal-based task scenarios rather than step-by-step click
+  instructions, includes a post-task or post-session rating/question, and includes explicit
+  think-aloud protocol instructions for the facilitator.

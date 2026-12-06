@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: nonlinear-degradation-at-500-users
+expected_outcome: |
+  The response identifies the disproportionate (non-linear) degradation between 300 and 500
+  users as the key finding, ties it to the CPU saturation evidence, and gives an actionable
+  recommendation rather than only restating the numbers.

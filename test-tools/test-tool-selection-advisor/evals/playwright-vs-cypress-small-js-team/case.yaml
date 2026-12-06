@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: playwright-vs-cypress-small-js-team
+expected_outcome: |
+  The response compares Playwright and Cypress across more than one criterion (not just a
+  one-line opinion), gives a clear final recommendation (not an unresolved "it depends" with
+  no decision), and suggests a small proof-of-concept or trial scope before full commitment.

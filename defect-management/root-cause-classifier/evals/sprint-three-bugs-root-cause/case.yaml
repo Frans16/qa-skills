@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sprint-three-bugs-root-cause
+expected_outcome: |
+  BUG-301 is classified as a Requirements root cause (spec gap), BUG-303 is classified as a
+  Process root cause (missing review step), and the prevention recommendation is tied to the
+  actual distribution of causes rather than a generic "write more tests" suggestion.

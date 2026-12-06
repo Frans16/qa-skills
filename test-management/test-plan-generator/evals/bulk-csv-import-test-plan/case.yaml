@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: bulk-csv-import-test-plan
+expected_outcome: |
+  The response includes an explicit in-scope/out-of-scope split (with a stated reason for
+  anything excluded), at least one explicit entry criterion and one explicit exit criterion,
+  and ties the test strategy to risk level (e.g. deeper coverage for data validation/error
+  handling vs lighter coverage for low-risk parts) rather than one uniform approach.

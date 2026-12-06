@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: checkout-use-case-flows
+expected_outcome: |
+  The response identifies the main success scenario as one test case, and derives at least one
+  exception flow test case for a plausible failure point (e.g. payment declined), with the
+  expected handling stated (e.g. order not created, user shown a decline message), not just a
+  generic "error occurs" case. Output distinguishes main flow from alternate/exception flows
+  and checks postconditions (order created / not created), not only that a screen was shown.

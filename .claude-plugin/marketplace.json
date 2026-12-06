@@ -1,0 +1,59 @@
+{
+  "name": "qa-skills",
+  "owner": {
+    "name": "Frans Marbun"
+  },
+  "metadata": {
+    "description": "Quality Assurance skills for Claude Code, organized by the ISTQB CTFL syllabus (fundamentals, static testing, test techniques, test management, test tools) plus specialist modules (automation, agile, performance, security, usability, mobile, AI-based testing)."
+  },
+  "plugins": [
+    { "name": "testing-principles-advisor", "source": "./fundamentals/testing-principles-advisor", "description": "Audits a test approach against the seven ISTQB testing principles." },
+    { "name": "test-process-mapper", "source": "./fundamentals/test-process-mapper", "description": "Maps a team's workflow onto the ISTQB fundamental test process and finds gaps." },
+
+    { "name": "requirements-review-facilitator", "source": "./static-testing/requirements-review-facilitator", "description": "Runs a structured static-testing review of a requirements or design doc." },
+    { "name": "static-analysis-report-interpreter", "source": "./static-testing/static-analysis-report-interpreter", "description": "Triages raw static analysis/lint/SAST output into a prioritized action list." },
+
+    { "name": "equivalence-partitioning-designer", "source": "./test-techniques/black-box/equivalence-partitioning-designer", "description": "Derives equivalence partitions and representative test values for an input." },
+    { "name": "boundary-value-analysis-designer", "source": "./test-techniques/black-box/boundary-value-analysis-designer", "description": "Derives boundary test values around valid/invalid partition edges." },
+    { "name": "decision-table-test-designer", "source": "./test-techniques/black-box/decision-table-test-designer", "description": "Builds a decision table for combined conditions and derives one test per rule." },
+    { "name": "state-transition-test-designer", "source": "./test-techniques/black-box/state-transition-test-designer", "description": "Models a feature's states/transitions and derives valid and invalid transition tests." },
+    { "name": "use-case-test-designer", "source": "./test-techniques/black-box/use-case-test-designer", "description": "Derives tests from a use case's main, alternate, and exception flows." },
+    { "name": "statement-branch-coverage-analyzer", "source": "./test-techniques/white-box/statement-branch-coverage-analyzer", "description": "Finds uncovered statements/branches in code or a coverage report and derives the tests to close them." },
+    { "name": "exploratory-charter-generator", "source": "./test-techniques/experience-based/exploratory-charter-generator", "description": "Generates session-based exploratory testing charters." },
+    { "name": "error-guessing-assistant", "source": "./test-techniques/experience-based/error-guessing-assistant", "description": "Generates error-guessing test ideas from common defect taxonomies." },
+
+    { "name": "test-plan-generator", "source": "./test-management/test-plan-generator", "description": "Drafts a test plan: scope, strategy, risk areas, entry/exit criteria." },
+    { "name": "risk-based-test-strategist", "source": "./test-management/risk-based-test-strategist", "description": "Prioritizes test effort by product risk (likelihood x impact)." },
+    { "name": "test-estimation-advisor", "source": "./test-management/test-estimation-advisor", "description": "Estimates testing effort using metrics-based and expert-based approaches." },
+    { "name": "test-progress-reporter", "source": "./test-management/test-progress-reporter", "description": "Turns test execution data into a status report with a ship/no-ship verdict." },
+    { "name": "test-closure-report-generator", "source": "./test-management/test-closure-report-generator", "description": "Produces a test closure report: exit criteria, open defects, lessons learned." },
+
+    { "name": "test-tool-selection-advisor", "source": "./test-tools/test-tool-selection-advisor", "description": "Evaluates test tools against fit, cost, viability, and integration criteria." },
+    { "name": "test-environment-readiness-checker", "source": "./test-tools/test-environment-readiness-checker", "description": "Validates a test environment against entry criteria before execution starts." },
+
+    { "name": "bug-report-writer", "source": "./defect-management/bug-report-writer", "description": "Converts a raw repro description or log dump into a structured bug report." },
+    { "name": "defect-triage-assistant", "source": "./defect-management/defect-triage-assistant", "description": "Triages a defect backlog by severity and priority, flags duplicates and stale items." },
+    { "name": "root-cause-classifier", "source": "./defect-management/root-cause-classifier", "description": "Classifies defects by root cause category to target prevention effort." },
+
+    { "name": "api-test-generator", "source": "./test-automation/api-test-generator", "description": "Generates automated API test suites from an OpenAPI spec or capture." },
+    { "name": "e2e-test-scaffolder", "source": "./test-automation/e2e-test-scaffolder", "description": "Scaffolds Playwright end-to-end test specs from a written test case." },
+    { "name": "test-automation-framework-advisor", "source": "./test-automation/test-automation-framework-advisor", "description": "Reviews or recommends automation architecture using the GTAA layers." },
+    { "name": "test-data-generator", "source": "./test-automation/test-data-generator", "description": "Generates synthetic test data/fixtures sized to a specific test's needs." },
+
+    { "name": "acceptance-criteria-test-mapper", "source": "./agile-testing/acceptance-criteria-test-mapper", "description": "Maps Gherkin/acceptance criteria to test cases and flags coverage gaps." },
+    { "name": "sprint-test-planner", "source": "./agile-testing/sprint-test-planner", "description": "Plans testing activity across a sprint, flagging stories at risk." },
+
+    { "name": "performance-test-scenario-generator", "source": "./performance-testing/performance-test-scenario-generator", "description": "Designs load/stress/soak/spike test scenarios from NFRs." },
+    { "name": "performance-results-analyzer", "source": "./performance-testing/performance-results-analyzer", "description": "Interprets load test results and identifies the likely bottleneck." },
+
+    { "name": "security-test-case-generator", "source": "./security-testing/security-test-case-generator", "description": "Generates defensive security test cases scoped to relevant OWASP categories." },
+    { "name": "threat-model-lite-generator", "source": "./security-testing/threat-model-lite-generator", "description": "Produces a lightweight STRIDE threat model to scope security testing." },
+
+    { "name": "usability-test-script-generator", "source": "./usability-testing/usability-test-script-generator", "description": "Generates a moderated usability test script from a user flow." },
+
+    { "name": "mobile-test-matrix-generator", "source": "./mobile-testing/mobile-test-matrix-generator", "description": "Generates a risk-weighted device/OS/network test matrix for a mobile feature." },
+
+    { "name": "llm-feature-test-case-generator", "source": "./ai-based-testing/llm-feature-test-case-generator", "description": "Generates test cases for LLM-powered features: injection, hallucination, consistency." },
+    { "name": "model-based-test-generator", "source": "./ai-based-testing/model-based-test-generator", "description": "Builds a behavioral model and derives tests to a defined coverage criterion." }
+  ]
+}

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: partitions-email-field
+expected_outcome: |
+  The response identifies at least one valid partition (a standard valid email) and multiple
+  distinct invalid partitions (e.g. missing @, empty/required-violation, wrong format), each
+  with its own representative test value and expected result, presented as a table. Invalid
+  reasons are kept as separate partitions rather than lumped into one generic "invalid" case.

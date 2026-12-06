@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: wrong-password-inline-error
+expected_outcome: |
+  The scaffolded Playwright test uses the exact given data-testid selectors, uses an
+  auto-waiting assertion (e.g. toBeVisible) instead of a manual sleep, and asserts both that
+  the error is visible and that the URL remains /login.
