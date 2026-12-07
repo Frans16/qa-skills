@@ -45,6 +45,8 @@
 
     { "name": "performance-test-scenario-generator", "source": "./performance-testing/performance-test-scenario-generator", "description": "Designs load/stress/soak/spike test scenarios from NFRs." },
     { "name": "performance-results-analyzer", "source": "./performance-testing/performance-results-analyzer", "description": "Interprets load test results and identifies the likely bottleneck." },
+    { "name": "requirement-intake-normalizer", "source": "./performance-testing/requirement-intake-normalizer", "description": "Validates a performance test requirement is complete before any scenario is designed from it." },
+    { "name": "istqb-threshold-gate", "source": "./performance-testing/istqb-threshold-gate", "description": "Validates a performance test scenario's workload phases and thresholds against ISTQB CTFL-PT rules before script generation." },
 
     { "name": "security-test-case-generator", "source": "./security-testing/security-test-case-generator", "description": "Generates defensive security test cases scoped to relevant OWASP categories." },
     { "name": "threat-model-lite-generator", "source": "./security-testing/threat-model-lite-generator", "description": "Produces a lightweight STRIDE threat model to scope security testing." },

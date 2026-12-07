@@ -134,6 +134,8 @@ Each skill folder is self-contained:
 |---|---|
 | `performance-test-scenario-generator` | Designs load/stress/soak/spike scenarios from NFRs |
 | `performance-results-analyzer` | Interprets load test results, identifies the likely bottleneck |
+| `requirement-intake-normalizer` | Validates a performance test requirement is complete before scenario design |
+| `istqb-threshold-gate` | Validates workload phases and thresholds against ISTQB CTFL-PT rules before script generation |
 
 ### Security testing
 | Skill | What it does |
