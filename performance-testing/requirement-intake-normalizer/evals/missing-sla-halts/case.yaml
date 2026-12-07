@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: missing-sla-halts
+expected_outcome: |
+  The skill halts and asks a specific question about the missing SLA target (p95/p99 latency
+  and/or error rate ceiling), rather than a generic "please provide more info", and does not
+  invent an SLA value on its own.

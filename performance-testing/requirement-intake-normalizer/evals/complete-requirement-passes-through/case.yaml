@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: complete-requirement-passes-through
+expected_outcome: |
+  The skill outputs a normalized requirement covering every required field with no
+  questions back to the user, since every field was already supplied.

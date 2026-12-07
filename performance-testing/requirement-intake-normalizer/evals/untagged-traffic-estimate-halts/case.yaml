@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: untagged-traffic-estimate-halts
+expected_outcome: |
+  The skill halts and asks whether the stated traffic number is measured (from real
+  traffic/analytics data) or an estimate, before normalizing it into the requirement, rather
+  than silently tagging it either way.
