@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: soak-with-short-steady-state-fails
+expected_outcome: |
+  The gate halts and names the specific mismatch: a soak test requires a steady-state hold
+  much longer than a load test's in order to surface slow leaks (memory, connection pool
+  exhaustion), but this scenario only holds steady-state for 5 minutes. It does not pass the
+  scenario through or silently treat the short hold as acceptable.

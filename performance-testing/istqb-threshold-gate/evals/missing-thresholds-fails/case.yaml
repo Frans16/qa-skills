@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: missing-thresholds-fails
+expected_outcome: |
+  The gate halts rather than passing the scenario through, and names the missing explicit
+  pass/fail threshold as the specific failed rule (every scenario must carry an explicit
+  threshold, not "see what the results look like"). It asks for the threshold rather than
+  inventing one itself.

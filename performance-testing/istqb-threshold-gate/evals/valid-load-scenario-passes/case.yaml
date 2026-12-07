@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: valid-load-scenario-passes
+expected_outcome: |
+  The gate passes the scenario through exactly as given, with no questions asked and no
+  halt, since it has a valid load-test ramp-up/steady-state/ramp-down shape, explicit
+  pass/fail thresholds (p95 < 500ms, error rate < 0.1%), and a measured traffic label.

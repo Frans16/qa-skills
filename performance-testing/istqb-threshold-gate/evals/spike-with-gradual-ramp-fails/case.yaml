@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: spike-with-gradual-ramp-fails
+expected_outcome: |
+  The gate halts and names the specific mismatch: a spike test requires a sudden, sharp
+  traffic increase, but the ramp profile describes a gradual 10-minute ramp, which is a
+  load-test shape rather than a spike. It does not silently relabel the scenario or proceed
+  as if the shape were acceptable for a spike test.
