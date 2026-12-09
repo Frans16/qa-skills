@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: traffic-basis-tagged
+expected_outcome: |
+  The response's scenario output includes a dedicated traffic basis field that carries
+  forward the "estimated" tag and its source from the requirement, rather than presenting
+  the number as if it were measured production data.

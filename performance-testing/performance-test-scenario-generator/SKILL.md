@@ -30,7 +30,10 @@ mix, think time between actions) tells you whether the system holds up when it m
 
 1. Get the target metrics (requests/sec, concurrent users, p95/p99 latency targets) from the
    NFR, or derive them from real production traffic data if available — a target invented
-   without grounding in actual or projected usage tests the wrong number.
+   without grounding in actual or projected usage tests the wrong number. Carry forward
+   whether each traffic number is `measured` or `estimated` (e.g. from the requirement intake's
+   tagged traffic profile) into the scenario's Traffic basis field below — never drop that
+   tag, since it's what tells a reader how much to trust the scenario's realism.
 2. Model a realistic request mix (which endpoints, in what proportion) and realistic think
    time between actions — a scenario hammering one endpoint at zero think time tests a
    pattern no real user produces.
@@ -50,6 +53,8 @@ mix, think time between actions) tells you whether the system holds up when it m
 
 **Type:** Load / Stress / Soak / Spike
 **Target metrics:** p95 < 500ms, throughput 200 req/s, error rate < 0.1%
+**Traffic basis:** measured / estimated — <source, e.g. "last 30 days production logs" or
+"no real traffic data, estimated from expected launch-day usage">
 
 ### Request mix
 | Endpoint | % of traffic | Think time |
