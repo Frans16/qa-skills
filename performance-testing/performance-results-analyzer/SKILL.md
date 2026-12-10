@@ -19,7 +19,12 @@ what's actually causing it to be high.
 ## Process
 
 1. Compare results against the stated target (from the test scenario's pass/fail criteria) —
-   report pass/fail explicitly, not just raw numbers without a verdict.
+   report pass/fail explicitly, not just raw numbers without a verdict. Compute this verdict
+   yourself from the raw metric value vs. the target; never take a pass/fail flag the tool's
+   own output also includes as the source of truth — that flag can be stale or wrong (e.g. a
+   k6 summary export's `thresholds` field disagreeing with k6's own printed pass/fail and exit
+   code for the same run). A tool's own flag can be cited as corroborating evidence, never as
+   the verdict itself.
 2. Read percentiles together, not the average alone — a good average with a bad p99 means a
    subset of requests are badly degraded while the average hides it; report both.
 3. Correlate latency degradation with load level: does latency stay flat until a specific
